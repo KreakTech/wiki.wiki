@@ -1,0 +1,33 @@
+This wiki page will contain all meeting logs.
+Please note that the meeting dates are in the DD/MM/YYYY format.
+Also note that the attendees section will be marked as "FULL" whenever all the members of the project are present to prevent duplication.
+***
+
+### 04/02/2022
+
+#### Meeting Attendees: 
+FULL
+#### Meeting Objectives: 
+* Getting to know each other.
+* Discussing initial ideas, going into possible feature lists.
+* Discussing everyone's abilities and interests.
+#### Meeting Outcomes:
+* A few ideas were proposed, an exclusive student-only social media app and a utilities for university students.
+* Everyone's skillset and interests were discussed.
+* Possible PROs and CONs of the proposed ideas was discussed on a basic level.
+#### Upcoming Meeting:
+The next meeting was planned to be held on **07/02/2023**.
+
+### 07/02/2022
+
+#### Meeting Attendees: 
+FULL
+#### Meeting Objectives: 
+* Further discuss project ideas, hopefully deciding on a project.
+* Discuss possible feature lists.
+#### Meeting Outcomes:
+* An idea (the utility app) was decided on, and it was decided that its pros were more significant than the possible cons.
+* For the utility app, the following features were proposed: Lunch Menus, Transportation Schedules, Campus Map, Events & Announcement, Study Resources, etc..
+#### Upcoming Meeting:
+The next meeting was planned to be held on **TBA**.
+
