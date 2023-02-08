@@ -1,10 +1,10 @@
 This wiki page will contain all meeting logs.
 Please note that the meeting dates are in the DD/MM/YYYY format.
 Also note that the attendees section will be marked as "FULL" whenever all the members of the project are present to prevent duplication.
+
 ***
 
-### 04/02/2022
-
+# 04/02/2022
 #### Meeting Attendees: 
 FULL
 #### Meeting Objectives: 
@@ -18,7 +18,8 @@ FULL
 #### Upcoming Meeting:
 The next meeting was planned to be held on **07/02/2023**.
 
-### 07/02/2022
+
+# 07/02/2022
 
 #### Meeting Attendees: 
 FULL
