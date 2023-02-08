@@ -5,11 +5,12 @@ To start off,
 The team members are as follows:
 
 
-Alhassan Raad Jassim Al-badri (@alhassanbilkent)
-Berke Kuzey Ardıç (@kuzeyaric)
-Egehan Yıldız (@egehanyildiz)
-Kürşat Alyamaç (@kursatalyamac)
-Ruşen Ali Yılmaz (@LikeGamerTr).
+Alhassan Raad Jassim Al-badri (@alhassanbilkent)<br>
+Berke Kuzey Ardıç (@kuzeyaric)<br>
+Egehan Yıldız (@egehanyildiz)<br>
+Kürşat Alyamaç (@kursatalyamac)<br>
+Ruşen Ali Yılmaz (@LikeGamerTr).<br>
 
 The project's title is -----------.
+<br>
 A short description is as follows: ---------.
