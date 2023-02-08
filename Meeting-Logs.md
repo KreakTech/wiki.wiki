@@ -12,7 +12,7 @@ FULL
 * Discussing initial ideas, going into possible feature lists.
 * Discussing everyone's abilities and interests.
 #### Meeting Outcomes:
-* A few ideas were proposed, an exclusive student-only social media app, an advanced fitness app with equipment specific planning, and a utilities for university students.
+* A few ideas were proposed, an exclusive student-only social media app, an advanced fitness app, and a utilities for university students.
 * Everyone's skillset and interests were discussed.
 * Possible PROs and CONs of the proposed ideas was discussed on a basic level.
 #### Upcoming Meeting:
