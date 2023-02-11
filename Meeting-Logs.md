@@ -30,5 +30,5 @@ FULL
 * An idea (the utility app) was decided on, and it was decided that its pros were more significant than the possible cons.
 * For the utility app, the following features were proposed: Lunch Menus, Transportation Schedules, Campus Map, Events & Announcement, Study Resources, etc..
 #### Upcoming Meeting:
-The next meeting was planned to be held on **TBA**.
+The next meeting was planned to be held on **a later TBA date**.
 
