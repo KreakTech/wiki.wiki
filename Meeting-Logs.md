@@ -33,3 +33,16 @@ FULL
 The next meeting was planned to be held on **a later TBA date**.
 
 
+# 14/02/2023
+
+#### Meeting Attendees: 
+FULL
+#### Meeting Objectives: 
+* Create a preliminary description.
+* Discuss features in detail, putting some on hold and others approved.
+#### Meeting Outcomes:
+* Discussed each feature in details, so everyone had a good idea of each feature.
+* We were able to come up with a finalized feature list, holding on some features that may be unrelated.
+* Created a description, to be edited if features change. 
+#### Upcoming Meeting:
+The next meeting was planned to be held on **a later TBA date**.
