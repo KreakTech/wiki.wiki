@@ -9,7 +9,6 @@ Please note that the log dates are in the DD/MM/YYYY format.
 #### Weekly Objectives: 
 #### Weekly Achievements: 
 
-
 # Berke Kuzey Ardıç
 ## DD/MM/YYYY
 
@@ -25,6 +24,11 @@ Please note that the log dates are in the DD/MM/YYYY format.
 # Kürşat Alyamaç
 ## DD/MM/YYYY
 
+#### Weekly Objectives: 
+#### Weekly Achievements: 
 
 # Ruşen Ali Yılmaz
 ## DD/MM/YYYY
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
