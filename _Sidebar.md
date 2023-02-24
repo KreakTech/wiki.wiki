@@ -7,7 +7,7 @@
       <li><a href="https://github.com/KreakTech/wiki/wiki/Meeting-Logs#14022023">14/02/2023</a></li>
     </ul>
 
-  <li><a href="https://github.com/KreakTech/wiki/wiki/">Personal Logs</a></li>
+  <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs">Personal Logs</a></li>
     <ul>
       <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs#alhassan-raad-jassim-al-badri">Alhassan Raad Jassim Al-badri</a></li>
       <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs#berke-kuzey-ard%C4%B1%C3%A7">Berke Kuzey Ardıç</a></li>
