@@ -9,6 +9,11 @@
 
   <li><a href="https://github.com/KreakTech/wiki/wiki/">Personal Logs</a></li>
     <ul>
+      <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs#alhassan-raad-jassim-al-badri">Alhassan Raad Jassim Al-badri</a></li>
+      <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs#berke-kuzey-ard%C4%B1%C3%A7">Berke Kuzey Ardıç</a></li>
+      <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs#egehan-y%C4%B1ld%C4%B1z">Egehan Yıldız</a></li>
+      <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs#k%C3%BCr%C5%9Fat-alyama%C3%A7">Kürşat Alyamaç</a></li>
+      <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs#ru%C5%9Fen-ali-y%C4%B1lmaz">Ruşen Ali Yılmaz</a></li>
     </ul>
 </li>
 </ul>
