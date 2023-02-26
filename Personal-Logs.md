@@ -16,7 +16,7 @@ Please note that the log dates are in the DD/MM/YYYY format.
 #### Weekly Achievements: 
 
 # Egehan Yıldız
-## Week of 12/02/2023 to 19/02/2023
+## Week of 13/02/2023 to 19/02/2023
 
 #### Weekly Objectives: 
 * Learning what a database is and it's concepts.
@@ -29,7 +29,7 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * Created my own simple database projects to get my hands dirty.(Sample Simple Projects)
 * Finished a couple of mySQL tutorials.
 
-## Week of 19/02/2023 to 26/02/2023
+## Week of 20/02/2023 to 26/02/2023
 
 #### Weekly Objectives: 
 * Learning general concept of API, REST and RESTFUL terms
