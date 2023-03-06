@@ -41,6 +41,15 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * I watched videos to understand how web works. 
 * I've learned basic annotations of lombok.
 
+## Week of 26/02/2023 to 05/03/2023
+
+#### Weekly Objectives: 
+* Learning Hibernate Deeply(DAO LAYER AND DB CONNECTION).
+
+#### Weekly Achievements: 
+* Ive watched many tutorial and made a solo hibernate project.
+* Started spring boot tutorials.
+
 # Kürşat Alyamaç
 ## DD/MM/YYYY
 
