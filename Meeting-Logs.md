@@ -46,3 +46,15 @@ FULL
 * Created a description, to be edited if features change. 
 #### Upcoming Meeting:
 The next meeting was planned to be held on **a later TBA date**.
+
+# 24/02/2023
+
+#### Meeting Attendees: 
+FULL
+#### Meeting Objectives: 
+* Discuss the preliminary requirements document that Rusen Ali & Alhassan drafted.
+#### Meeting Outcomes:
+* The descriptions of some features were edited, either removing unneccessary details or adding missing ones.
+* The document is ready for the next stage, and we can apply it to the provided template whenever it is provided.
+#### Upcoming Meeting:
+The next meeting was planned to be held on **a later TBA date**.
