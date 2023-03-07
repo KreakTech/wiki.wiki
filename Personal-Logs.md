@@ -4,13 +4,43 @@ Please note that the log dates are in the DD/MM/YYYY format.
 ***
 
 # Alhassan Raad Jassim Al-badri
-## DD/MM/YYYY
+## Week of 13/02/2023 to 19/02/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 20/02/2023 to 26/02/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 27/02/2023 to 05/03/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 06/03/2023 to 12/03/2023
 
 #### Weekly Objectives: 
 #### Weekly Achievements: 
 
 # Berke Kuzey Ardıç
-## DD/MM/YYYY
+## Week of 13/02/2023 to 19/02/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 20/02/2023 to 26/02/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 27/02/2023 to 05/03/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 06/03/2023 to 12/03/2023
 
 #### Weekly Objectives: 
 #### Weekly Achievements: 
@@ -51,13 +81,44 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * Started spring boot tutorials.
 
 # Kürşat Alyamaç
-## DD/MM/YYYY
+## Week of 13/02/2023 to 19/02/2023
 
 #### Weekly Objectives: 
 #### Weekly Achievements: 
 
+## Week of 20/02/2023 to 26/02/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 27/02/2023 to 05/03/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 06/03/2023 to 12/03/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+
 # Ruşen Ali Yılmaz
-## DD/MM/YYYY
+## Week of 13/02/2023 to 19/02/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 20/02/2023 to 26/02/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 27/02/2023 to 05/03/2023
+
+#### Weekly Objectives: 
+#### Weekly Achievements: 
+
+## Week of 06/03/2023 to 12/03/2023
 
 #### Weekly Objectives: 
 #### Weekly Achievements: 
