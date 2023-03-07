@@ -7,17 +7,28 @@ Please note that the log dates are in the DD/MM/YYYY format.
 ## Week of 13/02/2023 to 19/02/2023
 
 #### Weekly Objectives: 
+* Brush up on Spring Boot concepts & prepare to use them again.
 #### Weekly Achievements: 
+* I recalled the general concepts rendering me ready to use Spring Boot to make an effective REST API.
 
 ## Week of 20/02/2023 to 26/02/2023
 
 #### Weekly Objectives: 
+* Prepare a boilerplate for Spring Boot
 #### Weekly Achievements: 
+* Finished up the boilerplate for backend & pushed to repo.
+    * Used H2 as database for development purposes.
+    * Setup the ability to generate Swagger docs for API.
+    * Setup a sample entity (Post) & its corresponding controllers & database links.
 
 ## Week of 27/02/2023 to 05/03/2023
 
 #### Weekly Objectives: 
+* Start working on a preliminary requirements document to prepare for the up-coming task. (TBD with multiple team members)
 #### Weekly Achievements: 
+* Completed descriptions and documentations of all the features, ready for use in the official requirements document.
+    * This task was done in cooperation with Ruşen Ali Yılmaz.
+    * We went over this document as a team during [this meeting](https://github.com/KreakTech/wiki/wiki/Meeting-Logs#24022023), and made the required edits.
 
 ## Week of 06/03/2023 to 12/03/2023
 
