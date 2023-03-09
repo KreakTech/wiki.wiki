@@ -116,20 +116,20 @@ Please note that the log dates are in the DD/MM/YYYY format.
 # Ruşen Ali Yılmaz
 ## Week of 13/02/2023 to 19/02/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: Creating the groundwork for scrapers.
+#### Weekly Achievements: Created a class to help with the intricacies of HTTP connections. 
 
 ## Week of 20/02/2023 to 26/02/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: Continuation of the scraper groundwork.
+#### Weekly Achievements: Looked into Cafe D'hote scraping and what I would need for that. After several revisions, decided to create a new class for scraping.
 
 ## Week of 27/02/2023 to 05/03/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: Due to the upcoming presentation, changed the main goal to UI design.
+#### Weekly Achievements: Paused the work on scraper groundwork and started the UI design.
 
 ## Week of 06/03/2023 to 12/03/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: To complete the UI design.
+#### Weekly Achievements: UI design is partially completed but it required revisions.
