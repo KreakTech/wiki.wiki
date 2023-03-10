@@ -7,7 +7,6 @@
       <li><a href="https://github.com/KreakTech/wiki/wiki/Meeting-Logs#14022023">14/02/2023</a></li>
       <li><a href="https://github.com/KreakTech/wiki/wiki/Meeting-Logs#24022023">24/02/2023</a></li>
       <li><a href="https://github.com/KreakTech/wiki/wiki/Meeting-Logs#10032023">10/03/2023</a></li>
-
     </ul>
 
   <li><a href="https://github.com/KreakTech/wiki/wiki/Personal-Logs">Personal Logs</a></li>
