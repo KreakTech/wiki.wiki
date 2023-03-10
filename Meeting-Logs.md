@@ -58,3 +58,18 @@ FULL
 * The document is ready for the next stage, and we can apply it to the provided template whenever it is provided.
 #### Upcoming Meeting:
 The next meeting was planned to be held on **a later TBA date**.
+
+# 10/03/2023
+
+#### Meeting Attendees: 
+FULL
+#### Meeting Objectives: 
+* Look at the presentation & requirements report that was previously done.
+#### Meeting Outcomes:
+* We looked at both the presentation & requirements report and made corresponding edits to make it more suitable to the task description. 
+* We discussed next steps: 
+    * Kürşat & Alhassan will be preparing the presentation recording & will present the prepared presentation.
+    * We will start thinking about the next step -- Detailed Design Stage.
+    * We will possibly have some sort of barebones database or application model.
+#### Upcoming Meeting:
+The next meeting was planned to be held on **a later TBA date**.
