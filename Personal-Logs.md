@@ -33,7 +33,10 @@ Please note that the log dates are in the DD/MM/YYYY format.
 ## Week of 06/03/2023 to 12/03/2023
 
 #### Weekly Objectives: 
+* Implement testing & coverage tests into the current boilerplate.
+* Look into auto-deployment with GitHub actions and docker.
 #### Weekly Achievements: 
+* TBA
 
 # Berke Kuzey Ardıç
 ## Week of 13/02/2023 to 19/02/2023
