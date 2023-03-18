@@ -1,5 +1,6 @@
 <ul>
   <li><a href="https://github.com/KreakTech/wiki/wiki">Home Page</a></li>
+  <li><a href="https://github.com/KreakTech/wiki/wiki/Internal-Wiki">Internal Wiki</a></li>
   <li><a href="https://github.com/KreakTech/wiki/wiki/Meeting-Logs"> Meetings</a></li>
     <ul>
       <li><a href="https://github.com/KreakTech/wiki/wiki/Meeting-Logs#04022023">04/02/2023</a></li>
