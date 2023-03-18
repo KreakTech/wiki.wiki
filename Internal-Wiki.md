@@ -13,9 +13,10 @@ WIP
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ### Setup Steps (_2_) 
-1. Click `F1` and type `>Dev Containers: open Folder in Container`.
-2. After clicking on that option, select the folder in which the code exists. The first time might take a few minutes, please be patient.
-3. To access the console/logs of the backend service, open an external CMD/Terminal instance and run `docker logs -f container_name` (_3_).
+1. Duplicate `.env.example` and name it `.env`
+2. Click `F1` and type `>Dev Containers: open Folder in Container`.
+3. After clicking on that option, select the folder in which the code exists. The first time might take a few minutes, please be patient.
+4. To access the console/logs of the backend service, open an external CMD/Terminal instance and run `docker logs -f container_name` (_3_).
 5. You can now work on the code and use git with no issues!
 
 ### Remarks:
