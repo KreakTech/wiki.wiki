@@ -33,10 +33,24 @@ Please note that the log dates are in the DD/MM/YYYY format.
 ## Week of 06/03/2023 to 12/03/2023
 
 #### Weekly Objectives: 
-* Implement testing & coverage tests into the current boilerplate.
-* Look into auto-deployment with GitHub actions and docker.
+* Implement testing into the current boilerplate.
+* Look into auto-deployment with GitHub actions and docker. (Deferred to next week)
 #### Weekly Achievements: 
-* TBA
+* Completed testing and its automatic checks for PRs.
+
+## Week of 13/03/2023 to 19/03/2023
+#### Weekly Objectives: 
+* Look into auto-deployment with Github Actions & Docker.
+#### Weekly Achievements: 
+* Setup a linux server and prepare for docker deployment through GitHub Actions.
+* Dockerized the backend application (including db) with docker & docker-compose.
+* Implemented a github action workflow to automatically deploy the backend application.
+
+## Week of 20/03/2023 to 26/03/2023
+#### Weekly Objectives: 
+* Work on a db outline with Egehan Yıldız.
+#### Weekly Achievements: 
+* TBD
 
 # Berke Kuzey Ardıç
 ## Week of 13/02/2023 to 19/02/2023
