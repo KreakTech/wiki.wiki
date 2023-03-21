@@ -108,6 +108,28 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * Ive watched many tutorial and made a solo hibernate project.
 * Started spring boot tutorials.
 
+## Week of 06/03/2023 to 12/03/2023
+
+#### Weekly Objectives: 
+* Learning database design
+* Getting more familiar with spring boot
+
+#### Weekly Achievements: 
+* Ive succesfully finished 5 hours of database design tutorials
+* Ive also watched some sample configuration tutorials for spring boot project
+
+## Week of 13/03/2023 to 19/03/2023
+
+#### Weekly Objectives: 
+* Finishing database design and working on it with Alhassan
+
+#### Weekly Achievements: 
+* Ive succesfully finished some database design tutorial by watching additional 3 hours
+* Ive learned more about datadesign annotations in spring boot such as @OneToOneMapping, etc.
+* Ive gone over my spring boot notes again esspecially the ones about the dao layer.
+* Ive also watched couple of more videos about datajpa etc related to database design.
+* My friend Alhassan and I started to design the database and finished couple of sections in the app.
+
 # Kürşat Alyamaç
 ## Week of 13/02/2023 to 19/02/2023
 
