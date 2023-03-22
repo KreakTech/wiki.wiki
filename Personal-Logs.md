@@ -171,4 +171,8 @@ Please note that the log dates are in the DD/MM/YYYY format.
 ## Week of 06/03/2023 to 12/03/2023
 
 #### Weekly Objectives: To complete the UI design.
-#### Weekly Achievements: UI design is partially completed but it required revisions.
+#### Weekly Achievements: UI design is partially completed but it requires revisions.
+
+## Week of 12/03/2023 to 22/03/2023
+
+#### Weekly Achievements: Completion of the Scraper.java class with proper javaDOC compatible documentation along with the dish scraping part of the lunch menu scraper complete for Bilkent.
