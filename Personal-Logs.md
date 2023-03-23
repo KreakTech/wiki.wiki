@@ -49,6 +49,7 @@ Please note that the log dates are in the DD/MM/YYYY format.
 ## Week of 20/03/2023 to 26/03/2023
 #### Weekly Objectives: 
 * Work on a db outline with Egehan Yıldız.
+
 #### Weekly Achievements: 
 * TBD
 
@@ -56,22 +57,44 @@ Please note that the log dates are in the DD/MM/YYYY format.
 ## Week of 13/02/2023 to 19/02/2023
 
 #### Weekly Objectives: 
+Learn what framework is.
+Search on it's concepts
+
 #### Weekly Achievements: 
+I learned what framework is and searched on it's concepts.
+I started a springBoot course.
 
 ## Week of 20/02/2023 to 26/02/2023
 
 #### Weekly Objectives: 
-#### Weekly Achievements: 
+Learn the fundamentals of springBoot.
+
+#### Weekly Achievements:
+I learned the basics of springBoot.
 
 ## Week of 27/02/2023 to 05/03/2023
 
 #### Weekly Objectives: 
+Search about inheritance and interfaces.
+
 #### Weekly Achievements: 
+I learned inheritance, interfaces and made few simple implementation.
 
 ## Week of 06/03/2023 to 12/03/2023
 
 #### Weekly Objectives: 
+Work more on springBoot and work on boilerplate.
+
 #### Weekly Achievements: 
+I worked on boilerplate and realized I have to work more.
+
+## Week of 13/03/2023 to 19/03/2023
+
+#### Weekly Objectives:
+Learn about beans and dependency injection.
+
+#### Weekly Achievements:
+ I finished a course about beans and dependency injection.
 
 # Egehan Yıldız
 ## Week of 13/02/2023 to 19/02/2023
