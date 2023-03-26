@@ -51,7 +51,12 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * Work on a db outline with Egehan Yıldız.
 
 #### Weekly Achievements: 
-* TBD
+* Finished up the db model.
+* Discussed the model with the others to make sure we're on the same page.
+
+## Week of 27/03/2023 to 02/04/2023
+#### Weekly Objectives: 
+#### Weekly Achievements: 
 
 # Berke Kuzey Ardıç
 ## Week of 13/02/2023 to 19/02/2023
