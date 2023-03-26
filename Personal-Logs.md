@@ -156,23 +156,23 @@ Learn about beans and dependency injection.
 # Kürşat Alyamaç
 ## Week of 13/02/2023 to 19/02/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: Creating a boilerplate for the frontend of the project.
+#### Weekly Achievements: Created the inital repository for our frontend using Codenameone.
 
 ## Week of 20/02/2023 to 26/02/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: Continue to work on the concept design for the user interface
+#### Weekly Achievements: UI still requires a lot of revision but the flow of the app has been determined.
 
 ## Week of 27/02/2023 to 05/03/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: Prepare the presentation for the project.
+#### Weekly Achievements: Completed the presentation for the project.
 
 ## Week of 06/03/2023 to 12/03/2023
 
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### Weekly Objectives: Work on collecting data for the resources and tips feature of the project.
+#### Weekly Achievements: Collected the required data to create the content for the project.
 
 
 # Ruşen Ali Yılmaz
