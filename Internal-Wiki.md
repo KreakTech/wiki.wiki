@@ -28,4 +28,5 @@ WIP
 
 ### DISH
 HTTP POST for each meal, each language.
-![bigassimage](https://i.imgur.com/xKksiMO.png)
+
+![](https://i.imgur.com/xKksiMO.png)
