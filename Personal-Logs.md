@@ -204,3 +204,9 @@ Learn about beans and dependency injection.
 ## Week of 12/03/2023 to 22/03/2023
 
 #### Weekly Achievements: Completion of the Scraper.java class with proper javaDOC compatible documentation along with the dish scraping part of the lunch menu scraper complete for Bilkent.
+
+## Week of 22/03/2023 to 12/04/2023
+#### Paused Dev for Exam Prep
+
+## Week of 12/04/2023 to 17/07/2023
+#### Weekly Achievements: Completion of the BilkentScraper class. Created the scheduler for timer-connected automatic scraping. UI design in final revisions. 
