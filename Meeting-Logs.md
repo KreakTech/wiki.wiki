@@ -73,3 +73,10 @@ FULL
     * We will possibly have some sort of barebones database or application model.
 #### Upcoming Meeting:
 The next meeting was planned to be held on **a later TBA date**.
+
+# 14/04/2023
+
+#### Meeting Attendees:
+FULL
+#### Meeting Objectives:
+* Crunch meeting, also a catch-up with the team about progress about respective parts.
