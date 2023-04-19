@@ -55,8 +55,25 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * Discussed the model with the others to make sure we're on the same page.
 
 ## Week of 27/03/2023 to 02/04/2023
-#### Weekly Objectives: 
-#### Weekly Achievements: 
+#### MT PREP, PAUSED PROJECT PROGRESS.
+
+# Week of 03/04/2023 to 09/04/2023
+#### MT Exams, PAUSED PROJECT PROGRESS.
+
+# Week of 10/04/2023 to 16/04/2023
+#### MT Exams, PAUSED PROJECT PROGRESS.
+#### Weekly Objectives:
+* Setup a crunch with the team and get some good progress done.
+#### Weekly Outcomes: 
+* Finish a crunch with the team, getting on with many features, made good progress. (8hrs)
+
+# Week of 17/04/2023 to 23/04/2023
+#### Weekly Objectives:
+* Progress more on features, bug fixes, and scraper endpoint integration.
+* RabbitMQ Integration
+#### Weekly Outcomes:
+*
+
 
 # Berke Kuzey Ardıç
 ## Week of 13/02/2023 to 19/02/2023
