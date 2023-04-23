@@ -80,3 +80,10 @@ The next meeting was planned to be held on **a later TBA date**.
 FULL
 #### Meeting Objectives:
 * Crunch meeting, also a catch-up with the team about progress about respective parts.
+
+# 23/04/2023
+
+#### Meeting Attendees:
+FULL
+#### Meeting Objectives:
+* Setting up the simulator environments for extensive testing. In the last stretch of the database models and API endpoints. Frontend boilerplate refactoring and reimplementation of the interface elements using our framework Codename One.
