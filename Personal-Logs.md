@@ -225,5 +225,8 @@ Learn about beans and dependency injection.
 ## Week of 22/03/2023 to 12/04/2023
 #### Paused Dev for Exam Prep
 
-## Week of 12/04/2023 to 17/07/2023
+## Week of 12/04/2023 to 16/04/2023
 #### Weekly Achievements: Completion of the BilkentScraper class. Created the scheduler for timer-connected automatic scraping. UI design in final revisions. 
+
+## Week of 16/04/2023 to 23/04/2023
+#### Weekly Achievements: Applied fixed in the BilkentScraper class. Implemented the scraping for multilingual scraping of the school announcements. Created a new helper class to aid with RabbitMQ, which will be used for the database interactions of the scrapers.
