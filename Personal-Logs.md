@@ -230,3 +230,6 @@ Learn about beans and dependency injection.
 
 ## Week of 16/04/2023 to 23/04/2023
 #### Weekly Achievements: Applied fixes in the BilkentScraper class. Implemented the scraping for multilingual scraping of the school announcements. Created a new helper class to aid with RabbitMQ, which will be used for the database interactions of the scrapers.
+
+## Week of 23/04/2023 to 30/04/2023
+#### Weekly Achievements: Implemented the PDF scraping mechanisms, explored and found a way to get image calls for Bilkent student activities calendar. Implemented a bug fix for lunch-scraping. Finalized the UI design and helped write the UI design report.
