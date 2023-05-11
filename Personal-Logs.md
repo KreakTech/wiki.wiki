@@ -72,7 +72,47 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * Progress more on features, bug fixes, and scraper endpoint integration.
 * RabbitMQ Integration
 #### Weekly Outcomes:
-*
+* RabbitMQ integration complete, with a sample event to be handled.
+* Made good progress on scraper endpoint integration, almost done.
+
+# Week of 17/04/2023 to 23/04/2023
+#### Weekly Objectives:
+* Progress more on features, bug fixes, and scraper endpoint integration.
+* RabbitMQ Integration
+#### Weekly Outcomes:
+* RabbitMQ integration complete, with a sample event to be handled.
+* Made good progress on scraper endpoint integration, almost done.
+
+# Week of 24/04/2023 to 30/04/2023
+#### Weekly Objectives:
+* Work on entites, controllers & implement any missing endpoints.
+* Review code
+#### Weekly Outcomes:
+* Finalized entites, endpoints, and reviewed code by @EgehanYildiz about the tests.
+
+# Week of 01/05/2023 to 07/05/2023
+#### Weekly Objectives:
+* Finalize Scraper Communication Method
+* Brush up the code & finalize for deployment.
+#### Weekly Outcomes:
+* Implement RabbitMQ for handling of scraper methods.
+* Secured POST, PUT, DELETE, and PATCH with BASIC AUTHENTICATION so that normal users do not make any data altering changes.
+* Edit .env file to reflect finalized variable changes.
+* Reflect the .env file changes into the GitHub actions flow.
+
+# Week of 08/05/2023 to 14/05/2023
+#### Weekly Objectives:
+* Work with Frontend & Scraper team to ensure that all required endpoints are available.
+#### Weekly Outcomes:
+* Finalized entities
+* Added a few missing entity fields, implementing them into Repository, Service, ServiceImpl & Controller classes.
+* Added few missing endpoints, implementing its tests and corresponding changes.
+* Clean up the code, removing unrequired imports, etc..
+* Implement auto generation of `UNIVERSITY_FETCH` upon `UNVIERSITY` entity creation.
+* Normalize endpoints to use kebab-case (some-example).
+* 
+* BACKEND IS COMPLETE, ONLY MINOR CHANGES TO BE DONE, IF ANY.
+
 
 
 # Berke Kuzey Ardıç
