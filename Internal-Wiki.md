@@ -50,3 +50,6 @@ public class Enum {
 
 }
 ```
+
+# Backend API Endpoint Documentation:
+The documentation is currently deployed [here](http://34.91.101.206:8080/swagger-ui/index.html).
