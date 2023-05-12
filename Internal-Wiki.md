@@ -8,7 +8,6 @@ WIP
 ## Backend:
 
 ### Pre-Requisites:
-* VSCode (_1_)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 ### Setup Steps (_2_) 
