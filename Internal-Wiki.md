@@ -23,3 +23,31 @@ WIP
 1. How to exit the instance (turn off the backend)? CTRL+C (Win) or CMD+C (Mac).
 2. How to enable hot-restart? It is already enabled with the dev environment, just save your changes and the server will auto restart.
 3. How to push to production? You don't need to do anything special. We have setup an auto-deploy script, which builds the prod docker image, pushes it to dockerhub, and brings the prod-server upto date. This script is triggered when a PR is merged into master.
+
+
+# Common Enums:
+
+```java
+public class Enum {
+	public enum MapWaypointType {
+		BUILDING, CAFE, BUS_STOP, MARKET, UTILITY
+	}
+
+	public enum Language {
+		EN, TR
+	}
+
+	public enum MealType {
+		BREAKFAST, LUNCH, DINNER
+	}
+
+	public enum PhysicalStatus {
+		ONLINE, FACETOFACE
+	}
+
+	public enum EventType {
+		DAILY_MEAL, ANNOUNCEMENT, STUDENT_ACTIVITIES
+	}
+
+}
+```
