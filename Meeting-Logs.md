@@ -87,3 +87,31 @@ FULL
 FULL
 #### Meeting Objectives:
 * Setting up the simulator environments for extensive testing. In the last stretch of the database models and API endpoints. Frontend boilerplate refactoring and reimplementation of the interface elements using our framework Codename One.
+
+
+# 27/04/2023
+
+#### Meeting Attendees:
+FULL
+#### Meeting Objectives:
+* Another crunch meeting, catch-up with all the other teammates about progress.
+* Discussed frontend-backend & scraper-backend integrations and updated the wiki for ease.
+* Added API documentation for ease of use for frotend.
+* Cleared up confusion about endpoints.
+* Initiate work on requirements document, ask each member for their respective parts.
+
+# 03/05/2023
+
+#### Meeting Attendees:
+Alhassan & Rusen
+#### Meeting Objectives:
+* Work on integrating scraper-backend.
+* Setup rabbitmq utility & setup event pushing with correct data.
+
+# 07/05/2023
+
+#### Meeting Attendees:
+Alhassan & Rusen
+#### Meeting Objectives:
+* Setup docker & auto deployment.
+* Debug issues with docker image and docker compose.
