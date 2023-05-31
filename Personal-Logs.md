@@ -273,3 +273,15 @@ Learn about beans and dependency injection.
 
 ## Week of 23/04/2023 to 30/04/2023
 #### Weekly Achievements: Implemented the PDF scraping mechanisms, explored and found a way to get image calls for Bilkent student activities calendar. Implemented a bug fix for lunch-scraping. Finalized the UI design and helped write the UI design report.
+
+## Week of 31/04/2023 to 07/05/2023
+#### Weekly Achievements: Creation of a simplified JSON creation class. Created the announcement scraping and publishing mechanism. Optimized some expressions used for scraping. Implemented checks with the database to avoid unnecessary network traffic. Also did some debugging.
+
+## Week of 08/05/2023 to 16/05/2023 
+#### Weekly Achievements: Implemented docker for server deployment and server side builds.
+
+## Week of 17/05/2023 to 24/05/2023
+#### Weekly Achievements: Code maintenance, debugging. Added some missing comments. Removed docker as it led to unnecessary load on the server.
+
+## Week of 25/05/2023 to 31/05/2023
+#### Weekly Achievements: Helped debug the bus scraping part of the frontend. Prepared the final presentation. Wrote a proper readme for launching the scraper.
