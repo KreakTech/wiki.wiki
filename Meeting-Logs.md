@@ -115,3 +115,17 @@ Alhassan & Rusen
 #### Meeting Objectives:
 * Setup docker & auto deployment.
 * Debug issues with docker image and docker compose.
+
+# 12/05/2023
+#### Meeting Attendees:
+FULL
+### Meeting Objectives:
+* Clean up scraper and backend code and get ready for deployment.
+* Continue work on frontend and assist frontend team with integration into other parts of systems.
+
+# 02/06/2023
+#### Meeting Attendees:
+KURSAT, KUZEY
+### Meeting Objectives:
+* Make the DEMO VIDEO
+* Finalize the frontend, making the last touchups, finally ready for production.
