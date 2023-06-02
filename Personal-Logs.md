@@ -113,6 +113,13 @@ Please note that the log dates are in the DD/MM/YYYY format.
 * 
 * BACKEND IS COMPLETE, ONLY MINOR CHANGES TO BE DONE, IF ANY.
 
+# Week of 15/05/2023 to 21/05/2023
+#### Weekly Objectives:
+* Help out other teems in case any help is required.
+#### Weekly Outcomes:
+* Worked on frontend, fixing issues with BusScraper by using an internal endpoint.
+* Work on frontend's notification system & some css fixes regarding that.
+
 
 
 # Berke Kuzey Ardıç
