@@ -299,6 +299,77 @@ I started two courses about CodeName One and GUI
 #### Weekly Objectives: Work on collecting data for the resources and tips feature of the project.
 #### Weekly Achievements: Collected the required data to create the content for the project.
 
+## Week of 13/03/2023 to 19/03/2023
+
+#### Weekly Objectives:
+*Start to search about CodeName One framework
+
+#### Weekly Achievements:
+* Started searching about the framework, documentation read and GUI studied
+
+
+## Week of 20/03/2023 to 26/03/2023
+#### Weekly Objectives: 
+* Kuzey and me studied outline of our project and we discussed how implement details
+
+#### Weekly Achievements: 
+* Discussed the model with the others and searched about how to implement.
+
+## Week of 27/03/2023 to 02/04/2023
+#### MT PREP, PAUSED PROJECT PROGRESS.
+
+# Week of 03/04/2023 to 09/04/2023
+#### MT Exams, PAUSED PROJECT PROGRESS.
+
+# Week of 10/04/2023 to 16/04/2023
+#### MT Exams, PAUSED PROJECT PROGRESS.
+#### Weekly Objectives:
+* Setup a crunch with the team and get some good progress done.
+#### Weekly Outcomes: 
+* Finish a crunch with the team, getting on with many features, made good progress. (8hrs)
+
+# Week of 17/04/2023 to 23/04/2023
+#### Weekly Objectives:
+* We started and completed the base parts in CodeName One on crunch session and shared the details with Kuzey to handle them on our own.
+* Start to learn about interactions between GUI classes and study on our backend.
+#### Weekly Outcomes:
+* Classes regarding announcements and resources handled.
+* Made good progress on frontend discussed the details with Kuzey and keep on moving.
+
+# Week of 17/04/2023 to 23/04/2023
+#### Weekly Objectives:
+* Progress more on features of our app.
+#### Weekly Outcomes:
+* Basics of the all the classes are done.
+
+# Week of 24/04/2023 to 30/04/2023
+#### Weekly Objectives:
+* Work on the interactions between classes and create test objects to arrange the view
+* Review code
+#### Weekly Outcomes:
+* Code reviewed and a progress about resources made and other remaining parts are discussed with Kuzey
+
+# Week of 01/05/2023 to 07/05/2023
+#### Weekly Objectives:
+* Finalize Model classes and view classes connections
+* Test the busScraper class 
+* Implement the backend integration and connect endpoints
+#### Weekly Outcomes:
+* Model classes and view classes are connected 
+* BusScraper didn't work but the problem is fixed.
+* Endpoints are integrated
+
+# Week of 08/05/2023 to 14/05/2023
+#### Weekly Objectives:
+* Work with Backend & Scraper team.
+#### Weekly Outcomes:
+* Finalized all classes 
+* Added a few styling to the components.
+* Changed few endpoints because of the IP change.
+* Clean up the code, removing unused imports, etc..
+* FRONTEND IS COMPLETE.
+
+
 
 # Ruşen Ali Yılmaz
 ## Week of 13/02/2023 to 19/02/2023
